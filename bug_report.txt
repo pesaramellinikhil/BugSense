@@ -1,0 +1,282 @@
+Code:
+int x = 10
+System.out.println(x)
+
+Result:
+🟢 Low Severity: Missing semicolon in Java/C++.
+----------------------------------------
+Code:
+int x = 10
+System.out.println(x)
+
+Result:
+🟢 Low Severity: Missing semicolon in Java/C++.
+----------------------------------------
+Code:
+int x = 10
+System.out.println(x)
+
+Result:
+🟢 Low Severity: Missing semicolon in Java/C++.
+----------------------------------------
+Code:
+int x = 10
+System.out.println(x)
+
+Result:
+🟢 Low Severity: Missing semicolon in Java/C++.
+----------------------------------------
+Code:
+int x = 10
+System.out.println(x)
+
+Result:
+
+                🟡 Medium Severity: Unused variable detected.
+
+                Variable 'int x' is declared but never used.
+                Remove it if unnecessary.
+                
+----------------------------------------
+Code:
+for i in range(5)
+    print(i)
+
+Result:
+
+                🟢 Low Severity: Missing colon at line 1.
+
+                Suggested Fix:
+                for i in range(5):
+    print(i)
+                
+----------------------------------------
+Code:
+print(x+y
+
+Result:
+
+                🟢 Low Severity: Missing bracket detected.
+                You forgot to close '(' in your code.
+
+                Example:
+                print(x+y)
+                
+----------------------------------------
+Code:
+print("hello
+
+Result:
+
+                🟢 Low Severity: Missing quotation mark.
+
+                A string was opened but not closed.
+                Example:
+                print("Hello")
+                
+----------------------------------------
+Code:
+print(x+y
+
+Result:
+
+                🟢 Low Severity: Missing bracket detected.
+                You forgot to close '(' in your code.
+
+                Example:
+                print(x+y)
+                
+----------------------------------------
+Code:
+print(x+y
+
+Result:
+
+                Missing bracket detected ⚠️
+                You forgot to close '(' in your code.
+                Example:
+                print(x+y)
+                
+----------------------------------------
+Code:
+print("hello
+
+Result:
+
+                Missing quotation mark ⚠️
+
+                A string was opened but not closed.
+                Example:
+                print("Hello")
+                
+----------------------------------------
+Code:
+int x = 10
+System.out.println(x)
+
+Result:
+Syntax Warning ⚠️ Java/C++ statements usually end with semicolon (;).
+----------------------------------------
+Code:
+int x = 10
+System.out.println(x)
+
+Result:
+Syntax Warning ⚠️ Java/C++ statements usually end with semicolon (;).
+----------------------------------------
+Code:
+for i in range(5):
+    for j in range(5):
+        for k in range(5):
+            print(i,j,k)
+
+Result:
+
+        Complexity Warning ⚠️
+
+        Your code has many loops.
+        Time complexity may be high.
+        Try optimizing your logic.
+        
+----------------------------------------
+Code:
+for i in range(5):
+    for j in range(5):
+        for k in range(5):
+            print(i,j,k)
+
+Result:
+
+        Complexity Warning ⚠️
+
+        Your code has many loops.
+        Time complexity may be high.
+        Try optimizing your logic.
+        
+----------------------------------------
+Code:
+x = 10
+print("hello")
+
+Result:
+
+                Warning ⚠️ Unused variable detected.
+
+                Variable 'x' is declared but never used.
+                
+----------------------------------------
+Code:
+x = 10
+print("hello")
+
+Result:
+
+                Warning ⚠️ Unused variable detected.
+
+                Variable 'x' is declared but never used.
+                
+----------------------------------------
+Code:
+x = 10
+print("hello")
+
+Result:
+
+                Warning ⚠️ Unused variable detected.
+
+                Variable 'x' is declared but never used.
+                
+----------------------------------------
+Code:
+while True:
+    print("hello")
+
+Result:
+
+        Warning ⚠️ Possible infinite loop detected.
+        
+----------------------------------------
+Code:
+while True:
+    print("hello")
+
+Result:
+
+        Warning ⚠️ Possible infinite loop detected.
+
+        This loop may run forever unless you use 'break'.
+
+        Example Fix:
+        while True:
+            if condition:
+                break
+        
+----------------------------------------
+Code:
+while True:
+    print("hello")
+
+Result:
+
+        Warning ⚠️ Possible infinite loop detected.
+
+        This loop may run forever unless you use 'break'.
+
+        Example Fix:
+        while True:
+            if condition:
+                break
+        
+----------------------------------------
+Code:
+while True:
+    print("hello")
+
+Result:
+
+        Warning ⚠️ Possible infinite loop detected.
+
+        This loop may run forever unless you use 'break'.
+
+        Example Fix:
+        while True:
+            if condition:
+                break
+        
+----------------------------------------
+Code:
+while True:
+    print("hello")
+
+Result:
+
+    Warning ⚠️ Possible infinite loop detected.
+
+    This loop may run forever unless you use 'break'.
+    Example:
+    
+    while True:
+        if condition:
+            break
+    
+----------------------------------------
+Code:
+for i in range(5)
+    print(i)
+
+Result:
+
+            You forgot a colon (:) at line 1.
+
+            Suggested Fix:
+            for i in range(5):
+    print(i)
+            
+----------------------------------------
+Code:
+for i in range(5):
+    print(i)
+
+Result:
+No syntax errors found ✅
+----------------------------------------

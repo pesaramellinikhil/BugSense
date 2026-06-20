@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bug History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Bug Analysis History</h1>
+
+    <a href="/">Back to Home</a>
+
+    {% for code, result in records %}
+        <div class="result">
+            <h3>Code:</h3>
+            <pre>{{ code }}</pre>
+
+            <h3>Result:</h3>
+            <pre>{{ result }}</pre>
+        </div>
+    {% endfor %}
+</div>
+
+</body>
+</html>
